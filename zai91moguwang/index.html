@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91蘑菇网_蘑菇种植技术交流平台_食用菌产业资讯门户</title>
+<meta name="description" content="91蘑菇网是专注食用菌产业的资讯与技术交流平台，提供蘑菇种植技术、菌种选购指南、市场价格行情与行业新闻，服务菌农与合作社。">
+<meta name="keywords" content="91蘑菇网,蘑菇种植,食用菌,菌种,菌菇行情,种植技术">
+<meta name="author" content="91蘑菇网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.91moguwang.com/">
+<meta property="og:title" content="91蘑菇网_蘑菇种植技术交流平台_食用菌产业资讯门户">
+<meta property="og:description" content="91蘑菇网是专注食用菌产业的资讯与技术交流平台，提供蘑菇种植技术、菌种选购指南、市场价格行情与行业新闻。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91蘑菇网",
+  "url": "https://www.91moguwang.com/",
+  "description": "专注食用菌产业的资讯与技术交流平台，提供蘑菇种植技术、菌种选购与市场价格行情服务。",
+  "foundingDate": "2018-05-20",
+  "slogan": "让每一朵菌菇都长出好收成",
+  "areaServed": "中国",
+  "knowsAbout": ["蘑菇种植技术","食用菌栽培","菌种选育","菌菇市场行情"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-916-0091",
+    "contactType": "customer service"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91蘑菇网",
+  "url": "https://www.91moguwang.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91moguwang.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f7d63;
+  --brand-dark:#1f5b47;
+  --brand-light:#e6f2ec;
+  --accent:#d98324;
+  --accent-light:#fdf1e1;
+  --ink:#1e2b26;
+  --ink-soft:#4a5a53;
+  --line:#d8e4dd;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,91,71,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(100%,var(--maxw));margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{
+  display:flex;align-items:center;gap:9px;
+  font-weight:800;font-size:1.28rem;letter-spacing:.5px;
+  color:var(--brand-dark);flex-shrink:0;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:50% 50% 46% 46%;
+  background:radial-gradient(circle at 32% 28%,#5fae8f,var(--brand) 62%,var(--brand-dark));
+  box-shadow:inset 0 -6px 10px rgba(0,0,0,.12);
+  position:relative;flex-shrink:0;
+}
+.logo-mark::after{
+  content:"";position:absolute;left:50%;bottom:-5px;transform:translateX(-50%);
+  width:14px;height:10px;background:#e5d9c4;border-radius:3px 3px 6px 6px;
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:8px 12px;border-radius:9px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:9px 14px;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+.header-search{display:flex;align-items:center;gap:0;flex-shrink:0}
+.header-search input{
+  border:1px solid var(--line);border-radius:9px 0 0 9px;padding:8px 11px;
+  font-size:.9rem;width:150px;background:#fff;color:var(--ink);font-family:inherit;
+  transition:border-color .2s,width .25s;
+}
+.header-search input:focus{border-color:var(--brand);outline:none;width:180px}
+.header-search button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  border-radius:0 9px 9px 0;padding:8px 13px;font-size:.9rem;cursor:pointer;
+  font-family:inherit;transition:background .2s;
+}
+.header-search button:hover{background:var(--brand-dark)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1f5b47 0%,#2f7d63 52%,#3f9a78 100%);
+  color:#fff;padding:clamp(46px,7vw,86px) 0 clamp(44px,6vw,74px);
+}
+.hero::after{
+  content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;
+  border-radius:50%;background:rgba(255,255,255,.07);
+}
+.hero::before{
+  content:"";position:absolute;left:-70px;bottom:-120px;width:280px;height:280px;
+  border-radius:50%;background:rgba(217,131,36,.16);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(26px,4vw,52px);align-items:center;position:relative;z-index:2}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:5px 13px;border-radius:99px;font-size:.83rem;letter-spacing:.6px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.4vw,2.65rem);line-height:1.35;font-weight:800;
+  letter-spacing:.5px;margin-bottom:16px;
+}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero-lead{font-size:clamp(.96rem,1.15vw,1.06rem);color:rgba(255,255,255,.9);max-width:33em;margin-bottom:24px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:11px 24px;border-radius:11px;font-weight:600;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.16)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c37319}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.2)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,42px);margin-top:32px;position:relative;z-index:2}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd79a;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:rgba(255,255,255,.82)}
+
+/* ---------- Section shared ---------- */
+section{padding:clamp(46px,6vw,78px) 0}
+.sec-head{max-width:640px;margin-bottom:clamp(26px,3.4vw,42px)}
+.sec-kicker{
+  display:inline-block;color:var(--brand);font-weight:700;font-size:.84rem;
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:9px;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.5vw,1.95rem);line-height:1.35;font-weight:800;color:var(--brand-dark);
+  margin-bottom:10px;
+}
+.sec-head p{color:var(--ink-soft);font-size:.97rem}
+.divider{height:1px;background:var(--line);margin:0}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.about-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{width:100%;aspect-ratio:5/4;object-fit:cover;transition:transform .5s}
+.about-figure:hover img{transform:scale(1.04)}
+.about-text h2{font-size:clamp(1.4rem,2.5vw,1.9rem);color:var(--brand-dark);margin-bottom:14px;line-height:1.4}
+.about-text p{color:var(--ink-soft);margin-bottom:13px}
+.about-points{display:grid;gap:10px;margin-top:18px}
+.about-points li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;color:var(--ink)}
+.about-points li::before{
+  content:"✓";flex-shrink:0;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.8rem;font-weight:800;
+  display:grid;place-items:center;margin-top:3px;
+}
+
+/* ---------- Filter / services ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 16px;border-radius:99px;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px)}
+.svc-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 22px;box-shadow:0 2px 4px rgba(31,91,71,.03);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:10px;
+}
+.svc-card:hover,.svc-card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5c8;
+}
+.svc-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.3rem;font-weight:800;
+}
+.svc-card h3{font-size:1.06rem;color:var(--brand-dark);font-weight:700}
+.svc-card p{font-size:.92rem;color:var(--ink-soft);flex-grow:1}
+.svc-meta{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.4px}
+.empty-note{
+  display:none;padding:26px;text-align:center;color:var(--ink-soft);
+  background:var(--accent-light);border-radius:var(--radius);font-size:.94rem;
+}
+
+/* ---------- Articles ---------- */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2.6vw,30px)}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:box-shadow .22s,transform .22s;
+}
+.article-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article-card img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.article-card:hover img{transform:scale(1.05)}
+.article-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:9px;flex-grow:1}
+.article-body .cat{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.article-body h3{font-size:1.06rem;line-height:1.5;color:var(--brand-dark)}
+.article-body p{font-size:.91rem;color:var(--ink-soft);flex-grow:1}
+.article-foot{
+  display:flex;align-items:center;gap:14px;padding-top:8px;
+  border-top:1px dashed var(--line);font-size:.82rem;color:#7d8c85;
+}
+.action-btn{
+  background:none;border:none;padding:4px 8px;border-radius:7px;cursor:pointer;
+  font-size:.82rem;color:#6b7a73;font-family:inherit;display:inline-flex;align-items:center;gap:5px;
+  transition:background .18s,color .18s;
+}
+.action-btn:hover{background:var(--brand-light);color:var(--brand-dark)}
+.action-btn.liked{color:#c94b3d;font-weight:700;background:#fdeceb}
+.action-btn.saved{color:var(--brand-dark);font-weight:700;background:var(--brand-light)}
+
+/* ---------- Market table ---------- */
+.market-table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem}
+thead th{
+  background:var(--brand);color:#fff;text-align:left;padding:13px 16px;
+  font-weight:600;font-size:.87rem;letter-spacing:.5px;white-space:nowrap;
+}
+tbody td{padding:12px 16px;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--bg)}
+.up{color:#c94b3d;font-weight:700}
+.down{color:var(--brand);font-weight:700}
+.market-note{margin-top:12px;font-size:.82rem;color:#7d8c85}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:#b9d5c8;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;padding:17px 20px;
+  font-size:.97rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q span.ind{flex-shrink:0;transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q span.ind{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 20px;color:var(--ink-soft);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:18px}
+
+/* ---------- CTA / join ---------- */
+.join{
+  background:linear-gradient(135deg,#1f5b47,#2f7d63);color:#fff;border-radius:20px;
+  padding:clamp(30px,4.4vw,52px);display:grid;grid-template-columns:1.2fr .8fr;
+  gap:28px;align-items:center;
+}
+.join h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin-bottom:12px;line-height:1.4}
+.join p{color:rgba(255,255,255,.88);font-size:.95rem;margin-bottom:18px}
+.join form{display:flex;gap:10px;flex-wrap:wrap}
+.join input{
+  flex:1 1 200px;padding:11px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.join input::placeholder{color:rgba(255,255,255,.65)}
+.join input:focus{outline:2px solid #ffd79a;background:rgba(255,255,255,.2)}
+.join .btn-primary{flex-shrink:0}
+.join-figure{border-radius:14px;overflow:hidden;border:3px solid rgba(255,255,255,.2)}
+.form-msg{font-size:.87rem;color:#ffd79a;margin-top:10px;min-height:1.2em}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#14261f;color:#c3d4cb;padding:clamp(38px,5vw,58px) 0 26px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:26px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:13px;letter-spacing:.5px}
+.site-footer p{color:#93a89e;line-height:1.85}
+.footer-links li{margin-bottom:9px}
+.footer-links a{color:#c3d4cb;transition:color .2s}
+.footer-links a:hover{color:#ffd79a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#7f938a;font-size:.82rem;
+}
+
+/* ---------- Toast & back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:11px 22px;border-radius:11px;
+  font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:120;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,background .2s;
+  z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:560px}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .join{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    margin-left:0;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:10px 20px 16px;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:2px}
+  .nav-list a{padding:11px 12px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .header-search{order:3;width:100%;margin-top:10px}
+  .header-search input{flex:1;width:auto}
+  .header-search input:focus{width:auto}
+  .about-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .article-list{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:22px}
+  .hero-stats div strong{font-size:1.28rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="91蘑菇网首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      91蘑菇网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">技术服务</a></li>
+        <li><a href="#articles">菌菇资讯</a></li>
+        <li><a href="#market">行情参考</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+    <div class="header-search">
+      <label for="siteSearch" class="sr-only">站内搜索</label>
+      <input type="search" id="siteSearch" placeholder="搜索技术或资讯…" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">食用菌全产业链服务平台</span>
+        <h1 id="heroTitle">在91蘑菇网，把<em>蘑菇种植</em>做成一份稳当的事业</h1>
+        <p class="hero-lead">
+          从菌种挑选、培养料配比到出菇管理与采收分级，91蘑菇网把散落在田间棚里的经验整理成可复用的方法，让家庭菇房、合作社与中小型基地都能找到适合自己的节奏。每天更新的菌菇资讯与行情参考，帮你在种之前想清楚、卖之前看明白。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看技术服务</a>
+          <a class="btn btn-ghost" href="#articles">阅读最新资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8 年+</strong><span>持续运营时间</span></div>
+          <div><strong>1,300+</strong><span>技术问答积累</span></div>
+          <div><strong>260 期</strong><span>行情周报发布</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=900&q=70" alt="菇棚内整齐摆放的菌棒与正在生长的平菇" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=900&q=70" alt="新鲜采收的香菇摆放在竹筐中等待分级" loading="lazy" width="900" height="720">
+      </figure>
+      <div class="about-text">
+        <span class="sec-kicker">关于 91蘑菇网</span>
+        <h2 id="aboutTitle">一个愿意把菌菇讲清楚的平台</h2>
+        <p>
+          91蘑菇网起步于2018年，最初只是一份记录菇房温度、湿度和出菇批次的手写台账。后来我们把这份台账搬到线上，逐渐沉淀成一套面向普通种植者的知识库，内容覆盖菌种、基质、环境控制、病虫害识别与采收储运。
+        </p>
+        <p>
+          我们相信，蘑菇种植不是靠运气，而是靠一整套可以被观察、被记录、被复盘的细节。91蘑菇网所做的工作，就是把这些细节变成任何人都能读懂的语言，并且在每一个关键节点上给出可执行的建议。
+        </p>
+        <ul class="about-points">
+          <li>技术条目均由长期从事食用菌生产的编辑整理，按季节与品种分类归档</li>
+          <li>行情数据每周更新，区分产地、规格与等级，不做模糊的平均值</li>
+          <li>面向家庭菇房、合作社、中小型基地提供差异化阅读路径</li>
+          <li>所有方法都标注适用条件，避免「一招通吃」式的误导</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider" role="presentation"></div></div>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">技术服务</span>
+        <h2 id="servicesTitle">按品种与阶段拆解的蘑菇种植服务</h2>
+        <p>选择你关心的方向，下面的卡片会即时筛选。每张卡片对应一套持续更新的技术档案，涵盖操作步骤、常见误区与记录模板。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="服务分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="菌种" aria-pressed="false">菌种</button>
+        <button class="chip" data-filter="基质" aria-pressed="false">基质</button>
+        <button class="chip" data-filter="环境" aria-pressed="false">环境</button>
+        <button class="chip" data-filter="采收" aria-pressed="false">采收</button>
+      </div>
+      <div class="card-grid" id="serviceGrid">
+        <article class="svc-card" data-cat="菌种">
+          <div class="svc-icon" aria-hidden="true">菌</div>
+          <h3>菌种选择与母种扩繁</h3>
+          <p>从一级母种到栽培种的完整流程说明，讲清不同品种在温度适应性与抗杂能力上的差异，帮助你在引进菌种时少走弯路。</p>
+          <span class="svc-meta">适合家庭菇房与合作社</span>
+        </article>
+        <article class="svc-card" data-cat="基质">
+          <div class="svc-icon" aria-hidden="true">料</div>
+          <h3>培养料配比与发酵</h3>
+          <p>棉籽壳、木屑、玉米芯等主料的碳氮比计算，以及堆制发酵过程中的翻堆节点与水分控制要点，附可打印记录表。</p>
+          <span class="svc-meta">含五组常用配方</span>
+        </article>
+        <article class="svc-card" data-cat="环境">
+          <div class="svc-icon" aria-hidden="true">境</div>
+          <h3>菇房温湿度与通风</h3>
+          <p>不同出菇阶段对温度、湿度与二氧化碳浓度的要求，以及在没有自动设备时如何用简易手段完成调节。</p>
+          <span class="svc-meta">含四季调节方案</span>
+        </article>
+        <article class="svc-card" data-cat="采收">
+          <div class="svc-icon" aria-hidden="true">收</div>
+          <h3>采收分级与保鲜储运</h3>
+          <p>判断最佳采收时机的直观信号，采后预冷与包装方式的选择，以及短途与长途运输中的损耗控制经验。</p>
+          <span class="svc-meta">覆盖鲜销与初加工</span>
+        </article>
+        <article class="svc-card" data-cat="菌种">
+          <div class="svc-icon" aria-hidden="true">检</div>
+          <h3>杂菌识别与早期处置</h3>
+          <p>绿霉、链孢霉、细菌性斑点等常见问题的图像化对照，强调早期发现与隔离处置，减少整批损失。</p>
+          <span class="svc-meta">图谱持续补充中</span>
+        </article>
+        <article class="svc-card" data-cat="环境">
+          <div class="svc-icon" aria-hidden="true">棚</div>
+          <h3>菇棚搭建与改造建议</h3>
+          <p>从选址朝向到棚体材料的实用建议，讨论南方多雨与北方干燥地区在通风与保温上的取舍。</p>
+          <span class="svc-meta">含预算参考区间</span>
+        </article>
+      </div>
+      <p class="empty-note" id="serviceEmpty">该分类下暂未收录条目，试试切换到其他方向。</p>
+    </div>
+  </section>
+
+  <!-- Articles -->
+  <section id="articles" aria-labelledby="articlesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">菌菇资讯</span>
+        <h2 id="articlesTitle">从菇棚里长出来的观察与记录</h2>
+        <p>这里的每篇内容都来自实际生产场景的整理，你可以点赞、收藏，方便下次回到菇房对照查看。</p>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=800&q=70" alt="平菇菌棒表面出现密集的白色菌丝" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="cat">出菇管理</span>
+            <h3>菌丝长满后迟迟不出菇，先检查这三个变量</h3>
+            <p>满袋不出菇是种植中最常见的困惑之一。温度差、光照刺激与袋内二氧化碳浓度往往同时作用，按顺序排查比盲目喷水更有效。</p>
+            <div class="article-foot">
+              <button class="action-btn like-btn" type="button" data-count="128"><span aria-hidden="true">♡</span> 点赞 <b>128</b></button>
+              <button class="action-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="action-btn share-btn" type="button"><span aria-hidden="true">↗</span> 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?auto=format&fit=crop&w=800&q=70" alt="新鲜香菇菌盖的近距离纹理细节" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="cat">品种笔记</span>
+            <h3>香菇品种的温差偏好：春栽与秋栽怎么选</h3>
+            <p>不同香菇品种对变温刺激的响应差别很大。选错品种，管理再细也可能产量平平；选对品种，日常操作可以省下不少力气。</p>
+            <div class="article-foot">
+              <button class="action-btn like-btn" type="button" data-count="96"><span aria-hidden="true">♡</span> 点赞 <b>96</b></button>
+              <button class="action-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="action-btn share-btn" type="button"><span aria-hidden="true">↗</span> 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1607532941433-304659e8198a?auto=format&fit=crop&w=800&q=70" alt="种植者双手整理发酵中的培养料堆" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="cat">基质工艺</span>
+            <h3>发酵料翻堆的三次时机，怎么判断才准</h3>
+            <p>翻堆不是按天数机械执行。料堆中心温度、颜色变化与气味特征是更可靠的判断依据，本文给出一套轻量化的现场观察方法。</p>
+            <div class="article-foot">
+              <button class="action-btn like-btn" type="button" data-count="74"><span aria-hidden="true">♡</span> 点赞 <b>74</b></button>
+              <button class="action-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="action-btn share-btn" type="button"><span aria-hidden="true">↗</span> 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=800&q=70" alt="整齐排列的菌袋在菇架上出菇" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="cat">产业观察</span>
+            <h3>小型菇房如何把损耗率压到一成以内</h3>
+            <p>损耗往往发生在采收、预冷与运输三个环节的衔接处。把交接记录做细，比添置更多设备更能立竿见影地改善经营结果。</p>
+            <div class="article-foot">
+              <button class="action-btn like-btn" type="button" data-count="152"><span aria-hidden="true">♡</span> 点赞 <b>152</b></button>
+              <button class="action-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="action-btn share-btn" type="button"><span aria-hidden="true">↗</span> 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Market -->
+  <section id="market" aria-labelledby="marketTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">行情参考</span>
+        <h2 id="marketTitle">本周菌菇产地价格参考</h2>
+        <p>以下为单位批发参考区间，按产地与等级区分，仅供种植者判断出货节奏时作为参照，实际成交以当地收购商报价为准。</p>
+      </div>
+      <div class="market-table-wrap">
+        <table>
+          <caption class="sr-only">91蘑菇网整理的食用菌产地批发价格参考表</caption>
+          <thead>
+            <tr>
+              <th scope="col">品种</th>
+              <th scope="col">主要产区</th>
+              <th scope="col">规格</th>
+              <th scope="col">参考价（元/公斤）</th>
+              <th scope="col">较上周</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>香菇（鲜）</td>
+              <td>浙江丽水、湖北随州</td>
+              <td>菌盖 4–5 厘米</td>
+              <td>11.5 – 14.0</td>
+              <td class="up">↑ 0.8</td>
+            </tr>
+            <tr>
+              <td>平菇</td>
+              <td>河北保定、山东聊城</td>
+              <td>整丛鲜品</td>
+              <td>5.2 – 6.8</td>
+              <td class="down">↓ 0.3</td>
+            </tr>
+            <tr>
+              <td>金针菇</td>
+              <td>江苏徐州、福建漳州</td>
+              <td>工厂化袋装</td>
+              <td>6.0 – 7.5</td>
+              <td class="up">↑ 0.2</td>
+            </tr>
+            <tr>
+              <td>双孢蘑菇</td>
+              <td>山东、河南</td>
+              <td>一级白菇</td>
+              <td>13.0 – 16.0</td>
+              <td class="down">↓ 1.1</td>
+            </tr>
+            <tr>
+              <td>羊肚菌（干）</td>
+              <td>云南、四川</td>
+              <td>统货</td>
+              <td>620 – 780</td>
+              <td class="up">↑ 22</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="market-note">数据整理时间：2026年12月3日。价格随天气与到货量波动较大，建议结合本地实际情况判断。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问答</span>
+        <h2 id="faqTitle">新手最常问的几件事</h2>
+        <p>点击问题即可展开答案。如果这里没有覆盖你的疑问，欢迎在页尾社群入口留言。</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">完全零基础，能在家种蘑菇吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。建议从平菇或秀珍菇的成品菌包开始，它们对温度波动的容忍度较高，出菇周期也短。重点是保持稳定的湿度和通风，而不是频繁翻动菌包。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">菌包表面发绿是不是一定得扔掉？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定要全部丢弃。局部绿霉可以隔离后观察，但需要立刻降低环境湿度、加强通风，并检查同批次菌包。如果霉斑面积扩大或出现异味，就应当果断淘汰，避免扩散。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">出菇期到底该不该多喷水？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键在于空气湿度而非菌面积水。直接向菌盖大量喷水容易导致菇体发黏和水斑。更稳妥的做法是向地面与墙面喷雾，配合适度通风，让环境湿度缓慢上升。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">91蘑菇网的行情数据多久更新一次？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>行情参考通常每周整理一次，遇到节假日或极端天气导致价格明显波动时，会补充发布临时更新，并在页面标注整理时间，方便你判断数据的新鲜程度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">合作社想系统学习，有推荐路径吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先按「菌种—基质—环境—采收」的顺序完整读一遍技术服务板块，再结合自己的主栽品种回到资讯区查对应笔记。养成记录习惯，比反复更换方法更有价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">页面上的经验可以直接照搬吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议当作参考框架而非固定模板。不同地区的温湿度、水质、原料来源都会影响结果，先在少量菌包上做小规模验证，再逐步放大，是更稳妥的方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <h2 id="joinTitle">加入 91蘑菇网 每周技术简报</h2>
+          <p>每周一封，包含当周行情要点、一条可执行的技术提醒，以及一个来自真实菇房的小复盘。不打扰，随时可以退出。</p>
+          <form id="joinForm" novalidate>
+            <label for="joinEmail" class="sr-only">邮箱地址</label>
+            <input type="email" id="joinEmail" placeholder="请输入常用邮箱" required>
+            <button class="btn btn-primary" type="submit">订阅简报</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <figure class="join-figure">
+          <img src="https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&w=700&q=70" alt="养殖者在菇架旁记录温湿度数据" loading="lazy" width="700" height="500">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>91蘑菇网</h3>
+        <p>专注食用菌产业的资讯与技术交流平台。我们记录菇房里的细节，也把细节整理成能用的方法，陪你把每一批菌菇种得更从容。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">技术服务</a></li>
+          <li><a href="#articles">菌菇资讯</a></li>
+          <li><a href="#market">行情参考</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门专题</h3>
+        <ul class="footer-links">
+          <li><a href="#services">蘑菇种植技术</a></li>
+          <li><a href="#services">菌种选购指南</a></li>
+          <li><a href="#faq">杂菌防治问答</a></li>
+          <li><a href="#join">技术简报订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>咨询热线：400-916-0091<br>
+        邮箱：hello@91moguwang.com<br>
+        地址：浙江省丽水市庆元县香菇市场东侧二号楼</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91蘑菇网 版权所有</span>
+      <span>本页信息为种植参考，具体操作请结合本地实际条件</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 服务分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .svc-card'));
+  var emptyNote = document.getElementById('serviceEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyNote.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n++;
+        btn.querySelector('span').textContent = '♥';
+      } else {
+        n--;
+        btn.querySelector('span').textContent = '♡';
+      }
+      btn.setAttribute('data-count', n);
+      b.textContent = n;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('span').textContent = saved ? '★' : '☆';
+      btn.lastChild.textContent = saved ? ' 已收藏' : ' 收藏';
+      showToast(saved ? '已收藏，可在下次访问时回看' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.article-card').querySelector('h3').textContent.trim();
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + url).then(function(){
+          showToast('链接已复制，可分享给同行');
+        }).catch(function(){
+          showToast('分享链接：' + url);
+        });
+      } else {
+        showToast('分享链接：' + url);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 站内搜索过滤文章与服务 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      showToast('请输入关键词，例如「香菇」或「菌种」');
+      return;
+    }
+    var hit = 0;
+    document.querySelectorAll('#articleList .article-card').forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    document.querySelectorAll('#serviceGrid .svc-card').forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    showToast(hit > 0 ? '找到 ' + hit + ' 条与「' + searchInput.value.trim() + '」相关的内容' : '未找到相关内容，换个关键词试试');
+    document.getElementById('services').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') === -1){
+      formMsg.textContent = '请填写一个有效的邮箱地址。';
+      joinEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期技术简报将发送到 ' + v + '。';
+    showToast('已加入每周技术简报');
+    joinEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
